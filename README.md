@@ -1,1 +1,1 @@
-# ai-developer-journe
+# ai-developer-journey
